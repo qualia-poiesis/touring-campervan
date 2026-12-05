@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-touring-campervan",
+      "kind": "compile",
+      "source": "source/touring-campervan.vibe",
+      "out": "dist/touring-campervan.hmc"
+    }
+  ]
+}

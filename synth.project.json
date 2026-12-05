@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "touring-campervan",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/touring-campervan",
+  "entry_source": "source/touring-campervan.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

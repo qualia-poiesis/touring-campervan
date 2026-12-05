@@ -1,0 +1,35 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "POIESIS-WP-VEH-03",
+  "subject_id": "urn:qualia:design:touring-campervan:rev1",
+  "did": "did:q42:design:touring_campervan",
+  "title": "Two-Tone Vintage Ecopunk Touring Campervan & Mobile Knowledge Node",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{vehicles.rs,vehicle_cabins.rs,vehicle_exterior.rs} (rig campervan) and the two-tone orange/cream vintage campervan in the Community Grounds illustration.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/touring-campervan-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/touring-campervan.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/touring-campervan.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "pop_top_roof_and_awning_deployment",
+    "camper_cruising_suspension_and_wheel_spin",
+    "field_coworking_table_setup",
+    "rooftop_solar_charge_modulation"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}
